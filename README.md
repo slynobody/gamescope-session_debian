@@ -1,6 +1,6 @@
 # Gamescope session plus based on Valve's [`gamescope`](https://github.com/Plagman/gamescope)
 
-## Debian-based Fork
+## Debian-based Fork -- Steam Session ('Native Steam only' after Login)
 
 needed to run:
 > mkdir -R ~/.config/environment.d/
