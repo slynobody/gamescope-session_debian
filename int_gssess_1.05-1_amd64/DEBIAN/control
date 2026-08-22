@@ -1,5 +1,5 @@
 Package: int-gamescope-session
-Version: 1.04
+Version: 1.05
 Architecture: amd64
 Pre-Depends: steam-installer, xboxdrv, steam-devices, gamescope, mangohud, mangoapp
 Maintainer: slynobody <test@test.com>
