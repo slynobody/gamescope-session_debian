@@ -1,5 +1,15 @@
 # Gamescope session plus based on Valve's [`gamescope`](https://github.com/Plagman/gamescope)
 
+## Debian-based Fork
+
+needed to run:
+> mkdir -R ~/.config/environment.d/
+> cp debian-merge/etc/skel/.config/environment.d/gamescope-session-plus.conf ~/.config/environment.d/ 
+
+running with X11 currently (XWAYLAND) - want to try to experiment with wayland?
+edit XDG_SESSION_TYPE in /usr/share/gamescope-session-plus/gamescope-session-plus
+
+### old
 This project is not affiliated with Valve (inspiration was taken from
 their work on the Steam Deck). It is part of the ChimeraOS project, but
 aims to be usable on any distribution. Please report issues to the issue tracker.
@@ -7,20 +17,11 @@ aims to be usable on any distribution. Please report issues to the issue tracker
 Note that this project by itself does not provide any actual user session and only provides the common
 files needed by actual sessions such as https://github.com/ChimeraOS/gamescope-session-steam or https://github.com/ShadowBlip/OpenGamepadUI-session.
 
-## Installation
-
-A PKGBUILD for Archlinux is available [in the AUR](https://aur.archlinux.org/packages/gamescope-session-git).
-
-## Basic manual setup
-
-Copy this repository file structure into the appropriate places and you'll be
-able to start any available sessions on the Display Manager of your choice.
-
 # User Configuration
 
 The session sources environment from `~/.config/environment.d/*.conf` files.
 The easiest way to configure the session is to create `~/.config/environment.d/gamescope-session-plus.conf`
-and set variables there:
+and set your variables there, f.e.:
 
 ```bash
 # Size of the screen. If not set gamescope will detect native resolution from drm.

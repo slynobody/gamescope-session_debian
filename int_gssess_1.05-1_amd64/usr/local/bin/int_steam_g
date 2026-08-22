@@ -1,0 +1,19 @@
+#!/bin/sh
+LD_PRELOAD=$LD_PRELOAD:/usr/lib/\$LIB/libgamemode.so.0
+echo $DXVK_HUD
+export DXVK_HUD=none
+
+#med
+systemctl --user stop opensd
+systemctl --user start opensd
+
+/usr/lib/x86_64-linux-gnu/libexec/org_kde_powerdevil &
+/usr/local/bin/int_steam_g   local.org_kde_powerdevil /org/kde/Solid/PowerManagement/Actions/PowerProfile setProfile performance
+
+/usr/share/gamescope-session-plus/gamescope-session-plus 
+
+/usr/lib/x86_64-linux-gnu/libexec/org_kde_powerdevil &
+/usr/local/bin/int_steam_g   local.org_kde_powerdevil /org/kde/Solid/PowerManagement/Actions/PowerProfile setProfile balanced
+
+/usr/lib/x86_64-linux-gnu/libexec/plasma-dbus-run-session-if-needed /usr/bin/startplasma-wayland
+

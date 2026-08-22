@@ -1,0 +1,6 @@
+Package: int-gamescope-session
+Version: 1.04
+Architecture: amd64
+Pre-Depends: steam-installer, xboxdrv, steam-devices
+Maintainer: nobody <test@test.com>
+Description: int. make linux useable (gamescope-sessions)

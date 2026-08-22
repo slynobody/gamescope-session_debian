@@ -1,0 +1,4 @@
+#!/bin/bash
+#INTEL_DEBUG=norbc ZINK_DEBUG=norbc AMD_DEBUG=norbc 
+DXVK_HUD=fps \
+firejail --profile=/usr/local/etc/firejail/steam.profile -- /usr/games/steam -language german  -nochatui -nofriendsui -steamos3 -steamdeck  -console

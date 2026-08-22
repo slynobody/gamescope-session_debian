@@ -1,0 +1,8 @@
+#setcap 'CAP_SYS_NICE=eip' $(which gamescope)
+#setcap 'CAP_SYS_NICE=eip' $(which steam)
+chmod +x /usr/share/gamescope-session-plus/gamescope-session-plus  
+chmod +x /usr/share/gamescope-session-plus/device-quirks 
+echo "//// -> setcap 'CAP_SYS_NICE=eip' /usr/games/steam"
+echo "//// -> sudo usermod -a -G video <your-user-name>"
+udevadm control --reload
+udevadm trigger

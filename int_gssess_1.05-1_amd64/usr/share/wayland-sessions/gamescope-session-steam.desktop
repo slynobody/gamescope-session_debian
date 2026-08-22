@@ -1,0 +1,8 @@
+[Desktop Entry]
+Encoding=UTF-8
+Name=Steam_Gamemode
+Comment=Debian_Gamescope-Session
+Exec=/usr/share/gamescope-session-plus/gamescope-session-plus
+#Exec=gamescope-session-plus steam
+Type=Application
+DesktopNames=gamescope
