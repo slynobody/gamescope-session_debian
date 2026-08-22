@@ -4,9 +4,11 @@
 
 needed to run:
 > mkdir -R ~/.config/environment.d/
+>
 > cp debian-merge/etc/skel/.config/environment.d/gamescope-session-plus.conf ~/.config/environment.d/ 
 
 running with X11 currently (XWAYLAND) - want to try to experiment with wayland?
+
 edit XDG_SESSION_TYPE in /usr/share/gamescope-session-plus/gamescope-session-plus
 
 ### old
